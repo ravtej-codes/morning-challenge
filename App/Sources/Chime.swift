@@ -6,6 +6,8 @@ import AVFoundation
 enum Chime {
     private static var player: AVAudioPlayer?
 
+    static var isPlaying: Bool { player?.isPlaying == true }
+
     /// Called every second past the deadline, so it also restarts the bells after an
     /// interruption such as the alarm or a phone call.
     static func startLooping() {

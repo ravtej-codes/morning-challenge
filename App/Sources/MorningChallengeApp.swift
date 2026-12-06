@@ -21,6 +21,7 @@ struct MorningChallengeApp: App {
             // Keep the screen awake on every screen while the app is in front.
             UIApplication.shared.isIdleTimerDisabled = (phase == .active)
             if phase == .active {
+                Volume.ensureMinimum()
                 Task {
                     await Bells.requestPermissions()
                     await store.sync()
