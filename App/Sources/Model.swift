@@ -5,6 +5,7 @@ enum Activity: String, Codable, CaseIterable, Identifiable {
     case meditation = "Meditation — Muse or guided"
     case studyBoss = "Study Boss"
     case workBoss = "Work Boss"
+    case work = "Work"
 
     var id: String { rawValue }
 
@@ -14,6 +15,7 @@ enum Activity: String, Codable, CaseIterable, Identifiable {
         case .meditation: return "brain.head.profile"
         case .studyBoss: return "book"
         case .workBoss: return "briefcase"
+        case .work: return "laptopcomputer"
         }
     }
 }
