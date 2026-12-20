@@ -24,6 +24,7 @@ enum FocusArea: String, CaseIterable, Identifiable {
     case meditation = "Meditation"
     case reading = "Reading a book"
     case studying = "Studying"
+    case work = "Work"
 
     var id: String { rawValue }
 
@@ -33,6 +34,7 @@ enum FocusArea: String, CaseIterable, Identifiable {
         case .meditation: return "brain.head.profile"
         case .reading: return "book.closed"
         case .studying: return "pencil.and.list.clipboard"
+        case .work: return "briefcase"
         }
     }
 }
